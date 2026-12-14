@@ -2,7 +2,7 @@
   "name": "storerocket",
   "displayName": "StoreRocket Store Locator",
   "version": "1.0.0",
-  "description": "Set up and run the store locator on your website: add and update locations, get the install code, and see how visitors use it, including where they searched without finding a store.",
+  "description": "Set up and run your website's store locator (built-in free map with no API key, or Google Maps and Mapbox): add locations, get the install code, and see what visitors search for.",
   "author": {
     "name": "StoreRocket",
     "email": "hello@storerocket.io",

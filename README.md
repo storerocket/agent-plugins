@@ -2,7 +2,7 @@
 
 # StoreRocket for AI assistants
 
-Official plugins that connect AI assistants to [StoreRocket](https://storerocket.io?utm_source=claude&utm_medium=plugin&utm_campaign=agent-plugins), the store locator for your website. Set up your locator, add and update locations, and see what visitors search for, by asking.
+Official plugins that connect AI assistants to [StoreRocket](https://storerocket.io?utm_source=claude&utm_medium=plugin&utm_campaign=agent-plugins), the store locator for your website. Every plan includes a built-in free map (no API key required), or connect Google Maps or Mapbox anytime. Set up your locator, add and update locations, and see what visitors search for, by asking.
 
 | Plugin | What it gives you |
 |---|---|
